@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Daniyal Aziz</h1>
 
-<p align="center"><b>Junior Full Stack Web Developer</b></p>
+<p align="center"><b>SOFTWARE ENGINEER</b></p>
 
 <p align="center">💻 Code. 🏗️ Architecture. 🚀 Scale.</p>
 
